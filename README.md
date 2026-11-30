@@ -13,8 +13,8 @@ I enjoy solving complex problems, developing scalable applications, and explorin
 
 ### 💼 Experience & Leadership
 
-- **Software Engineer [June-2024-July-2026]** — [Zeus Learning](https://www.zeuslearning.com/)
-- **Web Lead [Aug-2022-Aug-2023]** — [Google Developer Student Clubs, MHSSCE](https://gdsc-mhssce.github.io/GDSC-MHSSCE/)
+- **Software Engineer [June 2024 - July 2026]** — [Zeus Learning](https://www.zeuslearning.com/)
+- **Web Lead [Aug 2022 - Aug 2023]** — [Google Developer Student Clubs, MHSSCE](https://gdsc-mhssce.github.io/GDSC-MHSSCE/)
 
 ### 🛠️ Tech Stack
 
